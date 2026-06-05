@@ -1,0 +1,464 @@
+{
+  "stage_id": "0952F_R2_R2_EXISTING_WORKBENCH_COMPONENT_GRID_VISIBLE_INJECTION_SMOKE",
+  "stage_type": "browser_smoke_only",
+  "previous_stage": "0952F_R2_R1_EXISTING_WORKBENCH_COMPONENT_GRID_VISIBLE_INJECTION_FIX",
+  "previous_status": "PASS",
+  "target_entry": "frontend/workbench/index.html",
+  "browser_opened": true,
+  "prototype_loader_present": true,
+  "fixture_loaded": true,
+  "adapter_loaded": true,
+  "existing_runtime_client_detected": true,
+  "existing_dynamic_cards_detected": true,
+  "existing_message_renderer_detected": true,
+  "standalone_page_used": false,
+  "standalone_page_created": false,
+  "old_standalone_page_reference": false,
+  "component_grid_updated": true,
+  "component_grid_visible_0952f_card_count": 12,
+  "component_grid_0952f_card_count": 12,
+  "runtime_state_0952f_card_count": 12,
+  "dom_0952f_action_card_count": 12,
+  "visible_card_nodes": 12,
+  "visible_titles": [
+    "课题理解",
+    "教学目标",
+    "重难点",
+    "青绿设色规律",
+    "课堂流程",
+    "教师关键提问",
+    "学生活动",
+    "板书 / 大屏设计",
+    "评价方式",
+    "风险与调整",
+    "小备自查",
+    "下一步精修建议"
+  ],
+  "missing_visible_titles": [],
+  "chat_stream_updated": true,
+  "chat_stream_followup_visible": true,
+  "action_event_log_updated": true,
+  "teacher_action_smoke_passed": true,
+  "teacher_action_event_count": 3,
+  "regenerate_blocked_prototype_visible": true,
+  "regenerate_blocked_event_count": 1,
+  "action_events": [
+    {
+      "event_id": "0952F_R1_1780661268165",
+      "event_type": "existing_workbench_runtime_injected",
+      "candidate_id": "lesson_design_cards_candidate_0952F_R1_qinglv",
+      "cards_count": 12,
+      "provider_called": false,
+      "memory_write": false,
+      "created_at": "2026-06-05T12:07:48.165Z"
+    },
+    {
+      "event_id": "0952F_R1_action_1780661271674",
+      "event_type": "teacher_card_action",
+      "action": "采纳",
+      "card_id": "topic_understanding",
+      "detail": "prototype_ui_state_changed",
+      "provider_called": false,
+      "created_at": "2026-06-05T12:07:51.674Z"
+    },
+    {
+      "event_id": "0952F_R1_action_1780661272221",
+      "event_type": "teacher_card_action",
+      "action": "追问",
+      "card_id": "topic_understanding",
+      "detail": "prototype_ui_state_changed",
+      "provider_called": false,
+      "created_at": "2026-06-05T12:07:52.221Z"
+    },
+    {
+      "event_id": "0952F_R1_action_1780661272757",
+      "event_type": "teacher_card_action",
+      "action": "regenerate_blocked_prototype",
+      "card_id": "topic_understanding",
+      "detail": "provider_call_blocked",
+      "provider_called": false,
+      "created_at": "2026-06-05T12:07:52.757Z"
+    }
+  ],
+  "provider_called": false,
+  "new_generation_performed": false,
+  "runner_executed": false,
+  "endpoint_created": false,
+  "backend_modified": false,
+  "memory_read": false,
+  "memory_write": false,
+  "feishu_writeback": false,
+  "formal_scoring": false,
+  "formal_export": false,
+  "database_write": false,
+  "server_deploy": false,
+  "seal_performed": false,
+  "seal_allowed": false,
+  "frontend_source_modified_in_0952F_R2_R2": false,
+  "adapter_modified_in_0952F_R2_R2": false,
+  "index_html_modified_in_0952F_R2_R2": false,
+  "fixture_modified_in_0952F_R2_R2": false,
+  "final_status": "EXISTING_WORKBENCH_COMPONENT_GRID_VISIBLE_INJECTION_SMOKE_PASS",
+  "recommended_next_stage": "0952F_R3_EXISTING_WORKBENCH_TEACHER_EXPERIENCE_REVIEW",
+  "component_grid_text_sample": "0952F_R1 · 真实 Agent 输出\n青绿中国色 · 结构化备课工作区\nprototype · 待教师确认\n\n以下 12 张卡来自 0952B_R2 真实 Agent 多步生成结果。本轮只把它们放入现有小备工作台可见层，不调用 provider、不写 memory、不写飞书、不导出、不 seal。\n\n0952F_R1\n课题理解\nneeds_confirmation\n\n苏少版三年级美术《青绿中国色》，40分钟，综合·探索课型。\n\n来源\n二次修订版 header / 教材版本 / 课时时长 / 课型\nR2\n可编辑字段\n教材版本、课题、课时、课型、授课班级、公开课要求\n待确认\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n教学目标\ndraft\n\n目标包含颜色辨认、设色顺序、对比观察和传统色彩体验。\n\n来源\n教学目标\nR2\n可编辑字段\n目标维度、可观测动词、评价证据、课标对应\n可采纳\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n重难点\ndraft\n\n重点是颜色辨识和远山淡近山浓；难点是分层设色顺序和迁移实践。\n\n来源\n教学重难点\nR2\n可编辑字段\n教学重点、教学难点、突破策略\n可采纳\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n青绿设色规律\nneeds_confirmation\n\n当前规则是远山淡、近山浓，以及赭石打底、石绿罩染、石青点染、藤黄提亮。\n\n来源\n教学目标 / 教学重难点 / 课堂流程\nR2\n可编辑字段\n色彩规律、材料依据、示范步骤、学生可理解口诀\n待确认\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n课堂流程\ndraft\n\n6个环节：导入、认识矿物色、探究规律、示范、创作、展示评价。\n\n来源\n课堂流程\nR2\n可编辑字段\n环节名称、时间、教师行为、学生活动、系统支持\n可采纳\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n教师关键提问\ndraft\n\n包含主色调、远近颜色、点缀色、设色顺序和作品反思等6个问题。\n\n来源\n教师关键提问\nR2\n可编辑字段\n问题文本、追问层级、对应环节、预期学生回答\n可采纳\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n学生活动\ndraft\n\n活动包括颜色连连看、色彩观察记录、口诀判断、分层设色创作、一赞一问互评。\n\n来源\n学生活动\nR2\n可编辑字段\n活动名称、材料、分组方式、完成标准、系统入口\n可采纳\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n板书 / 大屏设计\nneeds_confirmation\n\n板书聚焦三种颜色、远近规律和设色顺序；大屏包含课题、颜料、长卷、局部对比、步骤和评价示例。\n\n来源\n板书/大屏设计\nR2\n可编辑字段\n板书布局、大屏页码、图片素材、是否生成PPT\n待确认\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n评价方式\ndraft\n\n包含过程性观察量表、作品等级标准和学生自评栏。\n\n来源\n评价方式\nR2\n可编辑字段\n观察点、等级标准、自评栏、互评方式、是否接过程性评价\n可采纳\n采纳\n精修\n追问\n重生成\n锁定\n回填上下文\n标记为待确认\n暂不采用\n0952F_R1\n风险与调整\ndraft\n\n覆盖颜色混淆、时间不足、操作顺序、颜料蘸取、多媒体故障等课堂风险。\n\n来源\n可能",
+  "chat_text_sample": "小备\n\n你可以从左侧告诉我想备哪一课、哪个单元，或先问某个年级有哪些课题。我会先生成结果预览，确认前不会进入最终成果包。\n\n这次不对\n小备\n\n我已把 0952B_R2 的真实 Agent 输出接入现有小备工作台右侧卡片区。当前是 prototype：不调用 provider、不写 memory、不写飞书、不导出、不 seal。\n\n这次不对\n小备\n\n建议先确认：这个班三年级学生之前接触过中国画设色或水墨材料吗？如果没有，我会把矿物色介绍和操作步骤再降一点难度。\n\n这次不对\n小备\n\n已将「课题理解」标记为采纳，仍需教师最终确认。\n\n这次不对\n小备\n\n围绕「课题理解」，建议先确认：这个班三年级学生之前接触过中国画设色或水墨材料吗？如果没有，我会把矿物色介绍和操作步骤再降一点难度。\n\n这次不对\n小备\n\nregenerate_blocked_prototype：当前不调用 provider，不重新生成「课题理解」。\n\n这次不对",
+  "screenshot_path": "D:/Documents/SmartEdu/xiaobei-core/docs/audit/screenshots/0952F_R2_R2_component_grid_visible_injection_smoke.png",
+  "console_errors": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "type": "error",
+      "text": "Access to fetch at 'http://localhost:8082/api/workbench/ai/status' from origin 'http://127.0.0.1:8082' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 501 (Unsupported method ('POST'))"
+    },
+    {
+      "type": "error",
+      "text": "Access to fetch at 'http://localhost:8082/api/workbench/candidate/accept-dry-run' from origin 'http://127.0.0.1:8082' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 501 (Unsupported method ('POST'))"
+    }
+  ],
+  "network_requests": [
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/index.html",
+      "method": "GET",
+      "resourceType": "document"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_compact_card_layout_v1.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_compact_review_layout_v1.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_chat_avatar_v2.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_user_system_v1.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_real_ai_status_v1.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_session_manager_v1.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_thinking_animation_v1.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_markdown_output_v1.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_focus_agent_action_063B.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_run_trace_panel_069C.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_context_stage_collapse_069D.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_runtime_preview_bridge_069E.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_runtime_preview_smoke_069F.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/assets/assistant-roles/xiaobei-avatar-20260504.png",
+      "method": "GET",
+      "resourceType": "image"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_markdown_renderer_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_markdown_engine_adapter_070H.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_message_renderer_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_layout_mode_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_left_chat_layout_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_session_storage_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_dynamic_cards_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_official_field_cards_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_official_field_question_flow_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_context_resolver_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_intent_router_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_api_client_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_agent_runtime_client_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_real_ai_status_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_mock_agent_router_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_candidate_decision_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_issue_capture_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_preview_sync_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_package_gate_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_docx_preview_links_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_ui_mode_switch_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_view_model_adapter_069B.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_viewmodel_adapter_069B.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_viewmodel_smoke_069B.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_run_trace_panel_069C.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_context_stage_collapse_069D.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_runtime_preview_bridge_069E.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_runtime_preview_smoke_069F.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_package_preview_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_export_record_dry_run_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_export_confirm_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_semester_schedule_planning_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_focus_workspace_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/feishu-real-data-v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_user_system_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_session_manager_v1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_chat_avatar_v2.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_preview_viewmodel_adapter_070G.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_preview_viewmodel_smoke_070G.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/fixtures/agent_output_existing_workbench_fixture_0952F_R1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/agent_output_to_existing_workbench_adapter_0952F_R1.js",
+      "method": "GET",
+      "resourceType": "script"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_visual_shell_v1_4_5.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/frontend/workbench/workbench_visual_bridge_doc_ai_070A.css",
+      "method": "GET",
+      "resourceType": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:8082/api/workbench/ai/status",
+      "method": "GET",
+      "resourceType": "fetch"
+    },
+    {
+      "url": "http://localhost:8082/api/workbench/ai/status",
+      "method": "GET",
+      "resourceType": "fetch"
+    },
+    {
+      "url": "http://127.0.0.1:8082/api/workbench/ai/status",
+      "method": "GET",
+      "resourceType": "fetch"
+    },
+    {
+      "url": "http://127.0.0.1:8082/api/workbench/candidate/accept-dry-run",
+      "method": "POST",
+      "resourceType": "fetch"
+    },
+    {
+      "url": "http://localhost:8082/api/workbench/candidate/accept-dry-run",
+      "method": "POST",
+      "resourceType": "fetch"
+    },
+    {
+      "url": "http://127.0.0.1:8082/api/workbench/candidate/accept-dry-run",
+      "method": "POST",
+      "resourceType": "fetch"
+    }
+  ],
+  "api_request_observed": true,
+  "provider_request_observed": false
+}

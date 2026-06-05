@@ -1,0 +1,28 @@
+{
+  "package": "existing_workbench_component_grid_visible_injection_smoke_0952F_R2_R2.zip",
+  "stage_id": "0952F_R2_R2_EXISTING_WORKBENCH_COMPONENT_GRID_VISIBLE_INJECTION_SMOKE",
+  "final_status": "EXISTING_WORKBENCH_COMPONENT_GRID_VISIBLE_INJECTION_SMOKE_PASS",
+  "zip_entry_count": 7,
+  "entries": [
+    "docs/audit/existing_workbench_component_grid_visible_injection_smoke_0952F_R2_R2_report.md",
+    "docs/audit/existing_workbench_component_grid_visible_injection_smoke_0952F_R2_R2_result.json",
+    "docs/audit/existing_workbench_component_grid_visible_injection_smoke_0952F_R2_R2_checklist.json",
+    "docs/audit/screenshots/0952F_R2_R2_component_grid_visible_injection_smoke.png",
+    "docs/audit/screenshots/0952F_R2_R2_component_grid_visible_injection_dom_evidence.json",
+    "scripts/validate_existing_workbench_component_grid_visible_injection_smoke_0952F_R2_R2.py",
+    "docs/audit_packages/existing_workbench_component_grid_visible_injection_smoke_0952F_R2_R2_manifest.json"
+  ],
+  "forbidden_entries_absent": true,
+  "forbidden_entry_rules": [
+    "no frontend",
+    "no backend",
+    "no provider",
+    "no memory",
+    "no endpoint",
+    "no server deploy files",
+    "no .env",
+    "no token",
+    "no secret"
+  ],
+  "caveat": "browser evidence records pre-existing workbench API/CORS/404/501 noise; no provider request was observed and no backend or endpoint was created by this smoke"
+}
